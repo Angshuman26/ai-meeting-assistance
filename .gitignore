@@ -1,0 +1,14 @@
+# Secrets & Environment Variables
+.env
+
+# Virtual Environment
+.venv/
+venv/
+
+# Local data & temporary folders
+downloades/
+vector_db/
+
+# Python cache files
+__pycache__/
+*.pyc
